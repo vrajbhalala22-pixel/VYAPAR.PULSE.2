@@ -1,9 +1,10 @@
 name: Build Android App
 
 on:
+
 push:
 branches:
-[ main ]
+- main
 
 jobs:
 build:
@@ -19,7 +20,7 @@ steps:
       java-version: '17'
 
   - name: Grant execute permission and assemble
-    run |
+    run: |
       chmod +x gradlew
       ./gradlew assembleDebug
 
